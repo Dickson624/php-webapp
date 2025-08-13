@@ -1,0 +1,9 @@
+Dockerfile
+db_data/
+*.log
+vendor/
+node_modules/
+.git/
+.idea/
+.vscode/
+.env
